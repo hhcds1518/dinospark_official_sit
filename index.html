@@ -3,73 +3,160 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>AmounMonsters - Official Website</title>
+  <title>DinoSpark — VR Adventure on Meta Quest</title>
+  <meta name="description" content="DinoSpark is a VR multiplayer adventure: ride giant pets, enchant your hands and weapons with their elemental power, and reshape a living world with fire, water and electricity.">
   <style>
+    :root {
+      --ink: #1b1b1f;
+      --ink-soft: #4a4a55;
+      --line: #e6e6ee;
+      --bg: #f7f6f3;
+      --card: #ffffff;
+      --accent: #c0442b;
+      --accent-soft: #fdeeea;
+      --ember: #e8792b;
+      --tide: #2f86b8;
+      --spark: #6b5bd6;
+    }
+    * { box-sizing: border-box; }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      max-width: 720px;
+      max-width: 760px;
       margin: 0 auto;
-      padding: 40px 20px;
-      line-height: 1.6;
-      color: #222;
-      background-color: #f9f9fb;
+      padding: 48px 20px 64px;
+      line-height: 1.65;
+      color: var(--ink);
+      background-color: var(--bg);
+      background-image: radial-gradient(circle at 12% 0%, #fbe6de 0%, transparent 45%),
+                        radial-gradient(circle at 88% 8%, #e6ecfb 0%, transparent 40%);
+      background-repeat: no-repeat;
     }
     .card {
-      background: #fff;
-      padding: 32px;
-      border-radius: 12px;
-      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+      background: var(--card);
+      padding: 36px 34px;
+      border-radius: 14px;
+      box-shadow: 0 4px 24px rgba(20, 18, 30, 0.07);
     }
-    h1 { margin-top: 0; color: #111; }
     .tag {
       display: inline-block;
-      background: #e8f0fe;
-      color: #1a73e8;
+      background: var(--accent-soft);
+      color: var(--accent);
       padding: 4px 10px;
       border-radius: 6px;
-      font-size: 0.85em;
-      font-weight: 600;
-      margin-bottom: 16px;
+      font-size: 0.82em;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      margin-bottom: 14px;
     }
-    ul { padding-left: 20px; }
+    h1 { margin: 0 0 6px; font-size: 2.1em; letter-spacing: -0.01em; }
+    .subtitle { margin: 0 0 22px; color: var(--ink-soft); font-size: 1.02em; }
+    h2 {
+      margin: 34px 0 12px;
+      font-size: 1.16em;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--line);
+    }
+    p { margin: 0 0 14px; }
+    ul { padding-left: 20px; margin: 0 0 14px; }
+    li { margin-bottom: 10px; }
+    li strong { color: var(--ink); }
+    .dots { display: inline-flex; gap: 5px; vertical-align: middle; margin-left: 6px; }
+    .dots i { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
+    .dots .fire { background: var(--ember); }
+    .dots .water { background: var(--tide); }
+    .dots .electric { background: var(--spark); }
+    .status {
+      margin-top: 30px;
+      padding: 14px 16px;
+      background: #fbfaf7;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      font-size: 0.94em;
+      color: var(--ink-soft);
+    }
     footer {
-      margin-top: 32px;
+      margin-top: 30px;
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
       font-size: 0.9em;
-      color: #666;
-      border-top: 1px solid #eee;
-      padding-top: 16px;
+      color: #6b6b78;
     }
-    a { color: #1a73e8; text-decoration: none; }
+    footer p { margin: 0 0 8px; }
+    a { color: var(--accent); text-decoration: none; }
     a:hover { text-decoration: underline; }
+    @media (max-width: 520px) {
+      body { padding: 24px 14px 40px; }
+      .card { padding: 24px 20px; }
+      h1 { font-size: 1.7em; }
+    }
   </style>
 </head>
 <body>
   <div class="card">
-    <span class="tag">VR Multiplayer Game · Demo</span>
-    <h1>AmounMonsters</h1>
+    <span class="tag">VR Adventure &middot; Meta Quest</span>
+    <h1>DinoSpark</h1>
+    <p class="subtitle">Ride giant pets. Wear their elements. Change the world with them.</p>
+
     <p>
-      Welcome to the official site of <strong>AmounMonsters</strong>, a multiplayer VR physics comedy extraction game set in an underground ruin mine. Team up—or sneak around—to loot treasures, disguise yourself as monsters, and survive hilarious social chaos.
+      <strong>DinoSpark</strong> is a VR multiplayer adventure built for Meta Quest. You explore a
+      red-rock world on the back of enormous pets, reach up to their jaws to borrow fire, water or
+      electricity, and carry that power into your own hands and weapons &mdash; without ever stopping
+      to open a menu. Every element you pick up is also a tool for changing the world around you.
     </p>
 
     <h2>Key Features</h2>
     <ul>
-      <li><strong>Physics-Based Interaction:</strong> Hands-on VR grabbing, magnetic letter-crafting, and chaotic item physics.</li>
-      <li><strong>Monster Possession:</strong> Disguise yourself as underground creatures to trick other players.</li>
-      <li><strong>Multiplayer Extraction:</strong> Collect valuables and escape the mine together (or sabotage your friends along the way).</li>
+      <li>
+        <strong>Ride, climb and roam.</strong> Mount giant dinosaurs and move with your own body:
+        grab, swing and climb your way up slopes and onto your pet's back. A sealed oasis dragon
+        waits at the edge of the world for those who free it.
+      </li>
+      <li>
+        <strong>Pet-sourced elemental enchant.</strong> Hold your hand to your pet's mouth and its
+        element flows into you; touch a weapon and the element transfers to the blade. Ride in,
+        enchant, strike and pull away as one continuous motion instead of a rotation.
+      </li>
+      <li>
+        <strong>A world that answers back</strong><span class="dots"><i class="fire"></i><i class="water"></i><i class="electric"></i></span><br>
+        Fire spreads across grass and trees and leaves them scorched; water puts the fire out and
+        brings the grass back sooner; heat-cracked boulders only shatter when you burn them red and
+        then douse them &mdash; opening paths that were sealed. Electricity travels through water.
+      </li>
+      <li>
+        <strong>Elemental combat with real reactions.</strong> Fire keeps burning, electricity
+        paralyses for a moment (then grants a short immunity so nothing gets locked down forever),
+        and water soaks and slows. Combine them: electricity on a soaked target electrocutes it,
+        water snuffs out a burning one, fire on a wet one bursts into steam.
+      </li>
+      <li>
+        <strong>Eco egg steal.</strong> Wild parents guard their nests. Send your own pet out as a
+        decoy, slip in while they are distracted, and carry the egg out one-handed &mdash; which
+        means you cannot ride, cannot run at full speed, and will be chased a very long way.
+      </li>
+      <li>
+        <strong>A home on a dragon's back.</strong> Your base sits on the back of a bound oasis
+        dragon. Each new elemental pet you bring home lights an altar, opens a short hands-on trial,
+        and teaches you that element &mdash; no tutorial pop-ups, only places you can walk to.
+      </li>
     </ul>
 
-    <h2>Support & Contact</h2>
+    <h2>Support &amp; Contact</h2>
     <p>
-      If you have any questions, bug reports, or feedback, please contact us at:<br>
-      Email: <a href="mailto:your-email@example.com">your-email@example.com</a>
+      Questions, bug reports or feedback are all welcome:<br>
+      Email: <a href="mailto:kingbuffaloforasia@gmail.com">kingbuffaloforasia@gmail.com</a>
+    </p>
+
+    <p class="status">
+      DinoSpark is currently in development for Meta Quest. Features described on this page may
+      change before release.
     </p>
 
     <footer>
       <p>
-        Publisher: <strong>Your Name / Studio Name</strong><br>
-        <a href="./privacy.html">Privacy Policy</a> &middot; <a href="./terms.html">Terms of Service</a>
+        Publisher: <strong>Buffalo Studio</strong><br>
+        <a href="https://hhcds1518.github.io/vrgame-policies/">Privacy Policy</a> &middot; <a href="./terms.html">Terms of Service</a>
       </p>
-      <p>&copy; 2026 Your Name / Studio Name. All rights reserved.</p>
+      <p>&copy; 2026 Buffalo Studio. All rights reserved.</p>
     </footer>
   </div>
 </body>
